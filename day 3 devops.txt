@@ -1,0 +1,28 @@
+day 3 devops
+
+ls /sys/block
+
+
+file banai mkdir se or usme user add kiye "sudo adduser user"
+user 1 ,2,3 or ek group banaya "sudo groupadd frontend_grp" usme teeno ko add kr diya "sudo usermod -aG frontend_grp user" 
+
+chown permission dene mai kaam aata hai or change kr skte hai permission ko
+ls -l / : isse apan ko saari file or directory ka permission mil jaayegi
+
+assignment how to represent the permission in octal form 
+touch is used for the making files 
+ps aux is used for the seeing the processes running in bg as well as in momement
+
+
+top tell the processes in dynamically like in real time 
+pgrep sleep  dekhege kosni process chal rhi hai
+ps aux | grep sleep ?
+new banana k liye sleep (number) &
+
+
+----------------------
+sleep (number) &
+Ye command current shell ko 300 seconds (5 minutes) ke liye wait karata hai   
+
+htop ? k baare m padh kr aao 
+procceses ki multiple states kon kon si hoti hai

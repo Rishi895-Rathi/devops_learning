@@ -1,0 +1,59 @@
+find --help
+man 
+-perm 
+man find > logs
+ln a b
+touch 
+ls
+pwd
+ls -li
+man
+find
+--help
+head logs
+head -n 20 logs
+tail logs
+more logs
+/Example -To use or Search the contant of File 
+rm a
+ls -s a b
+cat 
+grp 
+man pages
+cat /etc/passwd
+
+--------
+To Add users in Ubuntu
+sudo adduser kushal
+--
+to Check id 
+id John
+id Root 
+
+----
+To work in Group 
+sudo groupadd <File name>
+--- To Give Permission to Another User 
+usermod -aG <FileName> <Username>
+After this you have access of File On Other User
+To see you have access on another user you have access or Not ---- id <username>
+--------------
+@File Structure :
+-Directories
+1. ls
+2. ls /
+3. ls /sbin
+3. /etc
+4. /proc
+
+5. /sys -- CHeck karna hai kya hai ye kya hota hai 
+6. /temp 
+7. /var
+8. /var/log - currents changes files
+9.ls /dev
+10. ls /boot -efi(Bios data and Boot data in efi dir)
+----Home Work
+/usr
+/run 
+/sys
+ 
